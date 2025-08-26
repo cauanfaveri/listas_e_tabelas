@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Lista e tabelas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--Exercício 1 Lista não ordenada-->
+    <main>Lista de Tecnologias de Desenvolvimento Web</main>
+   <ul>
+    <li>CSS</li>
+    <li>HTML</li>
+    <li>JavaScript</li>
+    <li>React</li>
+    <li>Node.js</li>
+   </ul>
+
+   <main>Itens de escritório</main>
+   <ul>
+    <li>Caneta</li>
+    <li>Papel</li>
+    <li>Laptop</li>
+    <li>Cadeira</li>
+    <li>Mesa</li>
+   </ul>
+<!--Exercício 2 Lista ordenada-->
+    <main>Etapas de Desenvolvimento de um projeto</main>
+    <ol>
+        <li>Definição de requisitos</li>
+        <li>Planejamento</li>
+        <li>Design</li>
+        <li>Implementação</li>
+        <li>Testes</li>
+        <li>Implantação</li>
+        <li>Manutenção</li>
+    </ol>
+    <main>Lista de prioridades</main>
+    <ol>
+        <li>Finalizar o relatório de vendas</li>
+        <li>Preparar a apresentação para a reunião</li>
+        <li>Revisar o código do projeto</li>
+        <li>Atualizar o banco de dados</li>
+        <li>Enviar o feedback para a equipe</li>
+    </ol>
+<!--Exercício 3 Listas aninhadas (Dentro de outra lista)-->
+<h1>Itens para Viagem</h1>
+<ul>
+    <main>Documentos</main>
+    <ul>
+        <li>Passaporte</li>
+        <li>Carteira de identidade</li>
+        <li>Vistos</li>
+    </ul>
+    <main>Roupas</main>
+        <ul>
+            <li>Camisetas</li>
+            <li>Calças</li>
+            <li>Sapatos</li>
+        </ul>
+    <main>Eletronicos</main>
+        <ul>
+            <li>Carregador de celular</li>
+            <li>Fones de ouvido</li>
+            <li>Adaptador de tomada</li>
+        </ul>
+</ul>
+<h1>Preparo de uma receita</h1>
+<ol>
+    <main>Ingredientes</main>
+    <ol>
+        <li>Farinha de trigo</li>
+        <li>Açúcar</li>
+        <li>Ovos</li>
+    </ol>
+    <main>Preparo</main>
+    <ol>
+        <li>Misturar os Ingredientes secos</li>
+        <li>Adicionar ovos e misturar bem</li>
+        <li>Colocar a massa na forma</li>
+    </ol>
+    <main>Cozimento</main>
+    <ol>
+        <li>Pré-aquecer o forno a 180°C</li>
+        <li>Assar por 30 minutos</li>
+        <li>Deixar esfriar antes de servir</li>
+    </ol>
+</ol>
+<!--Exercício 4 lista ord + lista ñ ord-->
+<!-- ol>li*2>ul>li*3-->
+<h2>Itens para comprar</h2>
+<ol>
+    <li> Supemercado
+        <ul>
+            <li>Arroz</li>
+            <li>Feijão</li>
+            <li>Leite</li>
+        </ul>
+    </li> 
+    <li> Farmácia
+        <ul>
+            <li>Paracetamol</li>
+            <li>Band-aid</li>
+            <li>Protetor solar</li>
+        </ul>
+    </li>
+</ol>
+
+<h2>Etapas para planejar uma festa</h2>
+<ul>
+    <li>Escolher data</li>
+</ul>
+<ul>
+    <li>Preparar lista de convidados</li>
+</ul>
+<ol>
+    <li>Amigos</li>
+    <li>Família</li>   
+    <li>Colegas de trabalho</li>
+</ol>
+<ul>
+    <li>Organizar a comida</li>
+</ul>
+<ol>
+    <li>Aperitivos</li>
+    <li>Bebidas</li>
+    <li>Prato principal</li>
+</ol>
+<!-- Exercício 5-->
+<table style="width:100%">
+    <tr><th colspan="5" style="text-align: center;">Tabela de Atividade</th></tr>
+    <tr>
+      <th>Id da Atividade</th>
+      <th>Descrição da Atividade</th>
+      <th>Data da Atividade</th>
+      <th>Usuário Responsável</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>001</td>
+      <td>Atualização de preços de produtos</td>
+      <td>01/09/2024</td>
+      <td>João da silva</td>
+      <td>Completa</td>
+    </tr>
+    <tr>
+      <td>002</td>
+      <td>Revisão da categoria de produtos</td>
+      <td>31/08/2024</td>
+      <td>Maria Oliveira</td>
+      <td>Completa</td>
+    </tr>
+    <tr>
+        <td>003</td>
+        <td>Implementação de novo layout de dashboard</td>
+        <td>29/08/2024</td>
+        <td>Carlos Pereira</td>
+        <td>Pendente</td>
+    </tr>
+    <tr>
+        <td colspan="5" style="text-align: center;">Fim das atividades</td>
+    </tr>
+  </table>
+  
+</body>
+</html>
